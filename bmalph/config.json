@@ -1,0 +1,9 @@
+{
+  "name": "URL Shortener with Click Analytics",
+  "description": "",
+  "createdAt": "2026-07-03T22:19:45.187Z",
+  "platform": "claude-code",
+  "upstreamVersions": {
+    "bmadCommit": "d1163f85"
+  }
+}
